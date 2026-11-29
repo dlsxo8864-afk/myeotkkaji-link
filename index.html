@@ -37,7 +37,7 @@
 const OWNER = 'dlsxo8864-afk', REPO = 'myeotkkaji-link';
 const params = new URLSearchParams(location.hash.slice(1));
 const key = params.get('k');
-const page = (params.get('p') || 'episodes').replace(/[^a-z0-9/_-]/gi, '');
+const page = (params.get('p') || 'scenarios').replace(/[^a-z0-9/_-]/gi, '');
 const msg = document.getElementById('msg'), sub = document.getElementById('sub'), retry = document.getElementById('retry');
 
 function show(title, detail, canRetry) {
